@@ -1,0 +1,4 @@
+burj-dusk.jpg: "The sun is setting over a large city" by Mohamed Ziyan, https://unsplash.com/photos/V7mhSpuHBks (Unsplash License)
+polyhaven/: models and textures from https://polyhaven.com (CC0)
+public/room/burj_night.jpg: "Burj Khalifa skyline in Dubai" by ZQ Lee, https://unsplash.com/photos/DcyL0IoCY0A (Unsplash License)
+public/draco/: Draco decoder by Google, as shipped with three.js (Apache License 2.0)
